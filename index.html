@@ -13,7 +13,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
     <meta name="author" content="Victoria Lutz">
-    <script src="/scripts/recipes.js"></script>
+    <script src="/scripts/bmi.js"></script>
 </head>
 <body>
 <header id="top-header">
@@ -41,8 +41,37 @@
 </header>
 
 <main id="home">
+    <section class="hero">
+                <source media="(min-width: 900px)" srcset="../images/hero.jpg">
+        <source media="(min-width: 480px)" srcset="../images/small-hero.jpg">
+        <img src="./images/hero.jpg" alt="Picture of veggies" loading="lazy">
+    </picture>
+            <a href="./recipes.html"><h2 class="button body-font">Click here to find recipes!</h2></a>
+    </section>
+    <section class="bmi">
 
-    
+        <h1 class="head-font">BMI Calculator</h1>
+        <div class="container">
+        <h1>BMI Calculator</h1>
+
+        <!-- Option for providing height 
+            and weight to the user-->
+        <p class="body-font">Height (in cm)</p>
+
+        <input type="text" id="height" />
+
+        <p class="body-font">Weight (in kg)</p>
+
+        <input type="text" id="weight" />
+
+        <button id="btn" class="body-font">Calculate</button>
+
+        <div id="result" class="body-font"></div>
+    </section>
+    <section id="recipe-reccomend">
+
+
+    </section>
 
 </main>
 

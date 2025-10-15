@@ -311,3 +311,64 @@ button:hover {
     cursor: pointer;
     width: 40px;
 }
+
+/* index page */
+
+.hero{
+    object-fit: fill;
+    height: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    top: 0;
+    left: 0;
+
+}
+
+.hero-img {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+
+.hero-text{
+    position: absolute;
+    padding: 35px;
+    text-align: center;
+    left: 4%;
+    top:50%
+}
+.hero-title{
+    position: absolute;
+    padding: 35px;
+    text-align: center;
+    left: 0%;
+    top:45%;
+    
+}
+
+.button{
+    position: absolute;
+    padding: 5px;
+    text-align: center;
+    left: 6%;
+    top:57%;
+    color: var(--secondary-color);
+    background-color: var(--primary-color);
+    border-radius: 5%;
+    border: 1px solid var(--second-accent-color);
+}
+
+.button:hover{
+    position: absolute;
+    padding: 10px;
+    text-align: center;
+    left: 6%;
+    top:57%;
+    background-color: var(--accent-color);
+    color: var(--tertiary-color);
+    border-radius: 5%;
+    border: 1px solid var(--primary-color);
+}
