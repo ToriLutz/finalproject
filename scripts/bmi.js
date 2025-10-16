@@ -1,9 +1,7 @@
-window.onload = () => {
-    let button = document.querySelector("#btn");
-
-    // Function for calculating BMI
-    button.addEventListener("click", calculateBMI);
-};
+document.addEventListener("DOMContentLoaded", () => {
+  const button = document.querySelector("#btn");
+  button.addEventListener("click", calculateBMI);
+});
 
 function calculateBMI() {
 

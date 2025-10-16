@@ -4,16 +4,18 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE-edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Recipe Finder! | Victoria Lutz</title>
-    <link rel="stylesheet" href="../../css/style.css">
-
+    <title>Fitness and Nutrition! | Victoria Lutz</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/style-smaller.css">
+    <link rel="icon" href="./images/favicon.ico">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
     <meta name="author" content="Victoria Lutz">
-    <script src="/scripts/bmi.js"></script>
+    
+    <script src="/scripts/low-calorie.js" type="module"></script>
 </head>
 <body>
 <header id="top-header">
@@ -24,7 +26,7 @@
     </h1>
     <nav>
 
-                <ul class="navigation body-font nav-menu ">
+            <ul class="navigation body-font nav-menu ">
             <li><a class="body-font" href = "./index.html">Home</a></li>
             <li><a class="body-font" href = "./recipe.html">Recipe Finder</a></li>
             <li><a class="body-font" href = "./calories.html">Calorie Calculator</a></li>
@@ -42,14 +44,16 @@
 
 <main id="home">
     <section class="hero">
-                <source media="(min-width: 900px)" srcset="../images/hero.jpg">
-        <source media="(min-width: 480px)" srcset="../images/small-hero.jpg">
-        <img src="./images/hero.jpg" alt="Picture of veggies" loading="lazy">
-    </picture>
-            <a href="./recipes.html"><h2 class="button body-font">Click here to find recipes!</h2></a>
+    <div class="hero-background">
+        <div class="hero-text">
+        <h2 class="button body-font">Click here to find recipes!</h2>
+        </div>
+    </div>
     </section>
+    <!--bmi calculator script-->
+    <script src="/scripts/bmi.js" type="module"></script>
     <section class="bmi">
-
+        <!--BMI calculator-->
         <h1 class="head-font">BMI Calculator</h1>
         <div class="container">
         <h1>BMI Calculator</h1>
@@ -68,8 +72,11 @@
 
         <div id="result" class="body-font"></div>
     </section>
-    <section id="recipe-reccomend">
+        <h2 class="head-font">Recommended recipes</h2>
+    <section id="recipe-recommend" class="cards-container">
 
+        
+        <!--recommended recipes-->
 
     </section>
 

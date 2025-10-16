@@ -1,4 +1,4 @@
-const apiKey = "a1dd3e6aa6cf4722b1021a0ad7f05d7e"; //spoonacular API
+const apiKey = "ac0ff9d8c66344cb81cdb77c863838f6"; //spoonacular API
 
 const USDA_API_KEY = 'UY80IrfAOXWpHRft40wkJPDmRd6Sw7Q0a4QLLAGx'; //USDA Api
 

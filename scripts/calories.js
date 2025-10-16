@@ -1,3 +1,5 @@
+
+
 document.addEventListener('DOMContentLoaded', () => {
     const foodList = document.getElementById('food-list');
     const totalCaloriesElement = document.getElementById('total-calories');
@@ -59,3 +61,4 @@ document.addEventListener('DOMContentLoaded', () => {
 
     loadFromLocalStorage();
 });
+
